@@ -4,6 +4,10 @@ import Navbar from '../components/Navbar';
 import { getProducts, getUsers } from '../services/api';
 // import { getProducts } from '../services/api';
 import { useAuth } from '../context/AuthContext';
+import '../styles/Dashboard.css';
+
+
+
 import toast from 'react-hot-toast';
 
 export default function Dashboard() {
